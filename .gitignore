@@ -1,0 +1,41 @@
+# KiCad temporary files
+*.tmp
+~*
+_autosave-*
+*.bak
+*.bck
+*-bak
+*-cache.lib
+*-rescue.lib
+*.dcm
+*.dsn
+*.ses
+fp-info-cache
+*.net
+
+# KiCad personal settings
+*.kicad_prl
+
+# Backup folders
+*-backups/
+backup/
+
+# Generated files
+*.zip
+*.pdf
+
+# Lock files
+*.lck
+
+# Temporary KiCad files
+*npDMuY
+*nSYhpX
+
+# macOS system files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
